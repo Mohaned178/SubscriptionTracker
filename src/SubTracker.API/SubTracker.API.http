@@ -1,0 +1,6 @@
+@SubTracker.API_HostAddress = http://localhost:5003
+
+GET {{SubTracker.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
